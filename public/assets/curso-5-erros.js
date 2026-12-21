@@ -5,8 +5,8 @@
 
   var CFG = {
     // ÚNICO lugar do link do checkout da Hotmart. Vazio = os botões avisam "checkout em configuração" e não levam a lugar nenhum.
-    // Cole aqui o link do produto R$ 7, ex.: 'https://pay.hotmart.com/XXXXXXXX'
-    CHECKOUT_URL: '',
+    // Produto Hotmart 9366622 "Os 5 erros do confinamento: aula ao vivo", R$ 7 à vista (oferta e2334loq).
+    CHECKOUT_URL: 'https://pay.hotmart.com/Y109112810U',
     PIXEL_ID: '974661415006489',
     CONTENT_NAME: 'Curso semanal 5 erros do confinamento',
     PRECO: 7,
