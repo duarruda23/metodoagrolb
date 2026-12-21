@@ -1,4 +1,4 @@
-// /os-5-erros-do-confinamento/qualificacao (rewrite no vercel.json). Função da Vercel.
+// /os-5-erros-do-confinamento/qualificacao (rewrite em public/vercel.json). Função da Vercel.
 // Repassa a pesquisa de qualificação da página /os-5-erros-do-confinamento/grupo para o n8n
 // (workflow da Bússola: upsert por event_id na Data Table lb_5_erros_qualificacao).
 // Passa pelo servidor porque o webhook só libera CORS para mentoriaagrolb.com.br e o preview roda em *.vercel.app.

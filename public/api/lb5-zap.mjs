@@ -1,4 +1,4 @@
-// /os-5-erros-do-confinamento/zap (rewrite no vercel.json). Função da Vercel: o projeto publica public/ como site
+// /os-5-erros-do-confinamento/zap (rewrite em public/vercel.json). Função da Vercel: o projeto publica public/ como site
 // estático, então as rotas do src/app (Next) não vão ao ar.
 // Leva o comprador do curso semanal "Os 5 erros do confinamento" ao grupo de WhatsApp da turma da semana.
 // O link vem do n8n: o workflow da Bússola cria um grupo novo toda segunda às 19h e grava na Data Table
