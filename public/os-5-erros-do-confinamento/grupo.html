@@ -115,7 +115,7 @@
       }else{
         h+='<input id="quiz-campo" type="'+(q.tipo==='tel'?'tel':'text')+'" '+(q.tipo==='tel'?'inputmode="numeric" autocomplete="tel-national" maxlength="15"':(q.chave==='nome'?'autocomplete="name" maxlength="80"':'maxlength="80"'))+' placeholder="'+q.placeholder+'">';
       }
-      h+='<p class="quiz-err" id="quiz-err" role="alert"></p><div class="acoes">'+(passo>0?'<button type="button" class="btn btn-ghost" id="quiz-voltar">Voltar</button>':'')+(q.tipo==='opcao'?'':'<button type="button" class="btn" id="quiz-proxima">Continuar</button>')+'</div>';
+      h+='<p class="quiz-err" id="quiz-err" role="alert"></p><div class="acoes">'+(passo>0?'<button type="button" class="btn btn-ghost" id="quiz-voltar">Voltar</button>':'')+(q.tipo==='opcao'?'':'<button type="button" class="btn btn-ghost" id="quiz-proxima">Continuar</button>')+'</div>';
       corpo.innerHTML=h;
       var campo=document.getElementById('quiz-campo');
       if(campo){

@@ -4,6 +4,8 @@
     { "source": "/5-erros-do-confinamento", "destination": "/5-erros-do-confinamento.html" },
     { "source": "/politica-de-privacidade", "destination": "/politica-de-privacidade.html" },
     { "source": "/os-5-erros-do-confinamento", "destination": "/os-5-erros-do-confinamento.html" },
-    { "source": "/os-5-erros-do-confinamento/grupo", "destination": "/os-5-erros-do-confinamento/grupo.html" }
+    { "source": "/os-5-erros-do-confinamento/grupo", "destination": "/os-5-erros-do-confinamento/grupo.html" },
+    { "source": "/os-5-erros-do-confinamento/zap", "destination": "/api/lb5-zap" },
+    { "source": "/os-5-erros-do-confinamento/qualificacao", "destination": "/api/lb5-qualificacao" }
   ]
 }
