@@ -1,0 +1,41 @@
+/* Curso semanal "Os 5 erros do confinamento" (R$ 7): complementa /assets/aula-5-erros.css. */
+.price-card{grid-area:form;order:3;background:var(--card-2);border:1px solid rgba(245,158,11,.45);border-radius:18px;padding:20px;box-shadow:0 20px 60px rgba(0,0,0,.55);display:grid;gap:12px}
+.price-card .lbl{font:800 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0}
+.price-card .valor{font:700 54px/1 var(--mono);color:var(--white);margin:0}
+.price-card .valor small{font-size:20px;color:var(--silver);margin-right:4px}
+.price-card ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.price-card li{position:relative;padding-left:24px;color:var(--silver);font-size:15px}
+.price-card li::before{content:"";position:absolute;left:2px;top:6px;width:12px;height:7px;border-left:3px solid var(--green,#22c55e);border-bottom:3px solid var(--green,#22c55e);transform:rotate(-45deg)}
+.price-card .btn{width:100%}
+.price-card .micro{margin:0}
+.checkout-aviso{display:none;margin:0;color:#fbbf24;font-size:14px}
+.checkout-aviso.show{display:block}
+.erros.longo li span{display:block;margin-top:4px}
+.erros.longo li em{font-style:normal;color:var(--white)}
+.passos{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--silver)}
+.passos li::before{content:counter(p);font:700 18px var(--mono);color:var(--gold);border:1px solid rgba(245,158,11,.5);width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
+.passos strong{color:var(--white)}
+.close-card .valor-final{font:700 34px var(--mono);color:var(--white);margin:6px 0 14px}
+@media(min-width:900px){.passos{grid-template-columns:repeat(3,1fr)}.price-card{padding:26px}}
+
+/* Pesquisa da página do grupo */
+.quiz{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.quiz-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
+.quiz-head p{margin:0}
+.quiz-barra{height:6px;background:#27272a;border-radius:6px;overflow:hidden;margin:10px 0 18px}
+.quiz-barra span{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.quiz h3{font:800 19px/1.25 var(--display);color:var(--white);margin:0 0 6px;text-transform:none;letter-spacing:-.01em}
+.quiz .sub{color:var(--silver);font-size:14px;margin:0 0 14px}
+.quiz input[type=text],.quiz input[type=tel]{width:100%;min-height:52px;border-radius:12px;border:1px solid var(--line);background:#09090b;color:var(--white);font:500 16px var(--body,inherit);padding:12px 14px}
+.quiz input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.quiz .opcoes{display:grid;gap:8px}
+.quiz .opcao{width:100%;min-height:50px;text-align:left;border-radius:12px;border:1px solid var(--line);background:#09090b;color:var(--white);font:600 15px var(--body,inherit);padding:12px 14px;cursor:pointer}
+.quiz .opcao:hover,.quiz .opcao[aria-pressed=true]{border-color:var(--gold);background:#1c1917}
+.quiz .acoes{display:flex;gap:10px;margin-top:14px}
+.quiz .acoes .btn{flex:1}
+.quiz .quiz-err{color:#f87171;font-size:14px;min-height:20px;margin:8px 0 0}
+.quiz .fim{text-align:center;padding:8px 0}
+.quiz .fim strong{display:block;font:800 18px var(--display);color:var(--white);margin-bottom:6px}
+.quiz[hidden]{display:none}
+.semana{color:var(--silver);font-size:13px;text-align:center;margin:8px 0 0}
