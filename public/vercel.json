@@ -1,3 +1,7 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/os-5-erros-do-confinamento/zap", "destination": "/api/lb5-zap" },
+    { "source": "/os-5-erros-do-confinamento/qualificacao", "destination": "/api/lb5-qualificacao" }
+  ]
 }

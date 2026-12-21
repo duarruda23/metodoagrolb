@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Entre no grupo da turma | Os 5 erros do confinamento</title>
+  <link rel="icon" href="/assets/lucas.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/aula-5-erros.css">
+  <link rel="stylesheet" href="/assets/curso-5-erros.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R4C8YMEJZV"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-R4C8YMEJZV");</script>
+  <script src="/assets/curso-5-erros.js"></script>
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+    fbq("init",LB5.CFG.PIXEL_ID);fbq("track","PageView");
+  </script>
+</head>
+<body>
+  <header class="wrap top"><span class="brand"><b>AGRO LB</b> Lucas Borba</span></header>
+
+  <main class="wrap wide">
+    <div class="thanks">
+      <div class="ok-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h1>Compra feita!</h1>
+    </div>
+
+    <div class="alert">
+      <strong>Falta um passo: entre no grupo da turma desta semana.</strong>
+      <p>O link da aula ao vivo, o dia e o horário saem no grupo do WhatsApp. Quem não entra no grupo não recebe.</p>
+    </div>
+
+    <a class="btn btn-wa" id="btn-grupo" href="/os-5-erros-do-confinamento/zap" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23s8.23 3.69 8.23 8.23-3.69 8.24-8.23 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.88 2.39 1 2.56c.12.17 1.74 2.65 4.2 3.71.59.25 1.05.41 1.4.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+      <span>Entrar no grupo da turma<small>Abre o WhatsApp</small></span>
+    </a>
+    <p class="semana" id="semana" aria-live="polite"></p>
+
+    <section class="quiz" id="quiz" aria-labelledby="quiz-titulo">
+      <div class="quiz-head">
+        <p class="kicker" id="quiz-titulo">Pesquisa rápida (opcional)</p>
+        <p class="micro" id="quiz-contador"></p>
+      </div>
+      <p class="micro">Leva um minuto. Com as respostas o Lucas prepara a aula para o tamanho da sua operação.</p>
+      <div class="quiz-barra" aria-hidden="true"><span id="quiz-barra"></span></div>
+      <div id="quiz-corpo"></div>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="wrap wide">
+    <p><a href="/politica-de-privacidade">Política de Privacidade</a></p>
+    <p>Este site não é afiliado ao Facebook nem à Meta. Resultados citados são de lotes da Agropecuária LB e não garantem o mesmo desempenho.</p>
+  </div></footer>
+
+  <script>
+  (function(){
+    // ---------- botão do grupo ----------
+    var btn=document.getElementById('btn-grupo'),semanaEl=document.getElementById('semana'),grupoSemana='';
+    btn.addEventListener('click',function(){
+      LB5.track('EntrouNoGrupo',{content_name:LB5.CFG.CONTENT_NAME},true);
+      LB5.gaEvent('click_grupo_whatsapp',{page_location:location.href});
+    });
+    // Só para mostrar de qual turma é o grupo e mandar junto da pesquisa; o botão funciona mesmo sem isso.
+    fetch(LB5.CFG.ZAP+'?formato=json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){
+      if(d&&d.semana){grupoSemana=d.semana;var p=d.semana.split('-');if(p.length===3)semanaEl.textContent='Turma da semana de '+p[2]+'/'+p[1];}
+    }).catch(function(){});
+
+    // ---------- pesquisa ----------
+    var PERGUNTAS=[
+      {tipo:'texto',chave:'nome',titulo:'Qual é o seu nome?',placeholder:'Seu nome'},
+      {tipo:'tel',chave:'whatsapp',titulo:'Seu WhatsApp com DDD',sub:'O mesmo número que vai entrar no grupo.',placeholder:'(00) 00000-0000'},
+      {tipo:'opcao',chave:'rebanho',titulo:'Quantas cabeças de gado você tem hoje?',opcoes:['Ainda não tenho gado','Até 50','De 51 a 200','De 201 a 500','De 501 a 1.000','Mais de 1.000']},
+      {tipo:'opcao',chave:'ja_confina',titulo:'Você já confina?',opcoes:['Ainda não, quero começar','Já confinei, mas parei','Sim, faço semiconfinamento','Sim, confinamento 100% fechado']},
+      {tipo:'opcao',chave:'cabecas_confinadas',titulo:'Quantas cabeças você confina por ciclo?',opcoes:['Nenhuma ainda','Até 20','De 21 a 50','De 51 a 200','De 201 a 500','Mais de 500']},
+      {tipo:'opcao',chave:'objetivo',titulo:'O que você mais quer resolver agora?',opcoes:['Começar a confinar do jeito certo','Melhorar o GMD do lote','Baixar o custo da arroba produzida','Comprar melhor o gado','Confinar mais cabeças','Organizar os números do confinamento']},
+      {tipo:'opcao',chave:'faturamento',titulo:'Quanto a pecuária fatura por ano para você?',sub:'Só para o Lucas entender o tamanho da operação.',opcoes:['Ainda não fatura','Até R$ 100 mil','De R$ 100 mil a R$ 300 mil','De R$ 300 mil a R$ 1 milhão','De R$ 1 milhão a R$ 3 milhões','Mais de R$ 3 milhões']},
+      {tipo:'texto',chave:'cidade',titulo:'Em que cidade e estado fica a sua fazenda?',placeholder:'Ex.: Petrolina, PE'}
+    ];
+    var corpo=document.getElementById('quiz-corpo'),barra=document.getElementById('quiz-barra'),contador=document.getElementById('quiz-contador');
+    var salvo=LB5.load(),respostas=salvo.respostas||{},passo=Math.min(salvo.passo||0,PERGUNTAS.length),enviando=false;
+
+    function mascara(v){var d=v.replace(/\D/g,'').slice(0,11),c=d.length>10?7:6,o='';if(d.length>0)o='('+d.slice(0,2);if(d.length>=3)o+=') '+d.slice(2,c);if(d.length>c)o+='-'+d.slice(c);return o;}
+    function valida(q,v){
+      v=String(v||'').trim();
+      if(q.chave==='nome')return v.length>=2&&/[A-Za-zÀ-ÿ]/.test(v)?'':'Digite seu nome.';
+      if(q.chave==='whatsapp'){var d=v.replace(/\D/g,'');return d.length>=10&&d.length<=11&&!/^(\d)\1+$/.test(d)?'':'Digite o WhatsApp com DDD, por exemplo (81) 99999-9999.';}
+      return v?'':'Escolha uma opção.';
+    }
+    function envia(){
+      var u=LB5.utms(),zap=String(respostas.whatsapp||'').replace(/\D/g,'');
+      var payload={formName:'lb-5-erros',event_id:LB5.eventId(),etapa:passo,total_etapas:PERGUNTAS.length,
+        nome:respostas.nome||'',whatsapp:zap?'55'+zap:'',email:'',grupo_semana:grupoSemana,
+        utm_source:u.utm_source||'',utm_medium:u.utm_medium||'',utm_campaign:u.utm_campaign||'',utm_content:u.utm_content||'',
+        origem:u.utm_source?(u.utm_medium?u.utm_source+'/'+u.utm_medium:u.utm_source):'direto',
+        pagina:location.pathname,respostas:respostas,enviado_em:new Date().toISOString()};
+      if(!LB5.CFG.QUALIFICACAO_WEBHOOK)return Promise.resolve();
+      return fetch(LB5.CFG.QUALIFICACAO_WEBHOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),keepalive:true}).catch(function(){});
+    }
+    function desenha(){
+      barra.style.width=Math.round(passo/PERGUNTAS.length*100)+'%';
+      if(passo>=PERGUNTAS.length){
+        contador.textContent='';
+        corpo.innerHTML='<div class="fim"><strong>Obrigado! Respostas enviadas.</strong><p class="micro">Agora é só entrar no grupo da turma, se ainda não entrou.</p></div>';
+        return;
+      }
+      var q=PERGUNTAS[passo],atual=respostas[q.chave]||'';
+      contador.textContent='Pergunta '+(passo+1)+' de '+PERGUNTAS.length;
+      var h='<h3>'+q.titulo+'</h3>'+(q.sub?'<p class="sub">'+q.sub+'</p>':'');
+      if(q.tipo==='opcao'){
+        h+='<div class="opcoes" role="group">'+q.opcoes.map(function(o,i){return '<button type="button" class="opcao" data-i="'+i+'" aria-pressed="'+(o===atual)+'">'+o+'</button>'}).join('')+'</div>';
+      }else{
+        h+='<input id="quiz-campo" type="'+(q.tipo==='tel'?'tel':'text')+'" '+(q.tipo==='tel'?'inputmode="numeric" autocomplete="tel-national" maxlength="15"':(q.chave==='nome'?'autocomplete="name" maxlength="80"':'maxlength="80"'))+' placeholder="'+q.placeholder+'">';
+      }
+      h+='<p class="quiz-err" id="quiz-err" role="alert"></p><div class="acoes">'+(passo>0?'<button type="button" class="btn btn-ghost" id="quiz-voltar">Voltar</button>':'')+(q.tipo==='opcao'?'':'<button type="button" class="btn btn-ghost" id="quiz-proxima">Continuar</button>')+'</div>';
+      corpo.innerHTML=h;
+      var campo=document.getElementById('quiz-campo');
+      if(campo){
+        campo.value=q.tipo==='tel'?mascara(atual):atual;
+        if(q.tipo==='tel')campo.addEventListener('input',function(){campo.value=mascara(campo.value)});
+        campo.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();responde(campo.value)}});
+        document.getElementById('quiz-proxima').addEventListener('click',function(){responde(campo.value)});
+      }
+      corpo.querySelectorAll('.opcao').forEach(function(b){b.addEventListener('click',function(){responde(q.opcoes[+b.dataset.i])})});
+      var v=document.getElementById('quiz-voltar');if(v)v.addEventListener('click',function(){passo--;LB5.save({passo:passo});desenha()});
+    }
+    function responde(valor){
+      if(enviando)return;
+      var q=PERGUNTAS[passo],erro=valida(q,valor);
+      if(erro){document.getElementById('quiz-err').textContent=erro;return;}
+      respostas[q.chave]=String(valor).trim().replace(/\s+/g,' ').slice(0,120);
+      passo++;enviando=true;
+      LB5.save({respostas:respostas,passo:passo});
+      if(passo===PERGUNTAS.length){LB5.track('QualificacaoEnviada',{content_name:LB5.CFG.CONTENT_NAME},true);LB5.gaEvent('qualificacao_enviada',{});}
+      envia().then(function(){enviando=false});
+      setTimeout(function(){enviando=false},1500);
+      desenha();
+    }
+    desenha();
+  })();
+  </script>
+</body>
+</html>
