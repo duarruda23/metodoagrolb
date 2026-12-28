@@ -16,10 +16,10 @@
   <link rel="icon" href="/assets/lucas.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/aula-5-erros.css">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="/assets/hero-lucas.webp" fetchpriority="high">
   <link rel="stylesheet" href="/assets/depoimentos.css">
-  <link rel="stylesheet" href="/assets/curso-5-erros.css">
+  <link rel="stylesheet" href="/assets/curso-5-erros-vendas.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R4C8YMEJZV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-R4C8YMEJZV");</script>
   <script src="/assets/curso-5-erros.js"></script>
@@ -31,52 +31,78 @@
   </script>
 </head>
 <body>
-  <header class="wrap top"><span class="brand"><b>AGRO LB</b> Lucas Borba</span></header>
+  <header class="top-nav">
+    <div class="container nav-in"><span class="nav-brand"><b class="brand-badge">AGRO LB</b> <span class="brand-text">Lucas Borba</span></span></div>
+  </header>
 
   <section class="hero">
-    <div class="wrap hero-in">
+    <img class="hero-bg" src="/assets/hero-lucas.webp" width="1400" height="1039" alt="Lucas Borba no curral da Agropecuária LB, ao pôr do sol" fetchpriority="high" decoding="async">
+    <div class="hero-noise" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="container hero-in">
       <div class="hero-txt">
-        <span class="badge">Aula ao vivo · toda semana · R$ 7</span>
-        <h1 class="h1-hero">Os 5 erros do confinamento <em>que tiram o lucro do seu lote</em></h1>
-        <p class="lead">Uma aula ao vivo com o Lucas Borba, da Agropecuária LB. Ele mostra onde o dinheiro escapa no confinamento usando os números dos lotes dele, inclusive os dos erros que já cometeu.</p>
-        <p class="seal">Agropecuária LB · Estudo e manejo que geram resultados</p>
+        <div class="hero-kicker"><span class="kicker-pill">Aula ao vivo · toda semana · R$ 7</span></div>
+        <h1 class="hero-headline">Os 5 erros do confinamento <i>que tiram o lucro do seu lote</i></h1>
+        <p class="hero-tagline">Uma aula ao vivo com o Lucas Borba, da Agropecuária LB. Ele mostra onde o dinheiro escapa no confinamento usando os números dos lotes dele, inclusive os dos erros que já cometeu.</p>
       </div>
 
-      <div class="price-card" id="oferta">
-        <p class="lbl">Ingresso da turma desta semana</p>
-        <p class="valor"><small>R$</small>7</p>
-        <ul>
+      <div class="checkout-card" id="oferta">
+        <span class="card-pill">Ingresso da turma desta semana</span>
+        <div class="pricing-spotlight"><p class="preco"><span class="currency">R$</span><span class="number">7</span></p></div>
+        <ul class="card-list">
           <li>Aula ao vivo com o Lucas, com perguntas no chat</li>
           <li>Grupo da turma no WhatsApp, onde sai o link da aula</li>
         </ul>
-        <a class="btn js-checkout" href="#oferta" data-pos="hero">Quero entrar na turma por R$ 7</a>
+        <a class="btn-checkout js-checkout" href="#oferta" data-pos="hero">Quero entrar na turma por R$ 7</a>
         <p class="checkout-aviso" role="status">O pagamento ainda está sendo configurado. Volte em alguns minutos.</p>
         <p class="micro">Pagamento pela Hotmart. Depois da compra você entra no grupo da turma da semana.</p>
       </div>
 
-      <img class="hero-photo" src="/assets/hero-lucas.webp" width="1400" height="1039" alt="Lucas Borba no curral da Agropecuária LB, ao pôr do sol" fetchpriority="low" decoding="async">
+      <div class="hero-footer"><p class="seal">Agropecuária LB · Estudo e manejo que geram resultados</p></div>
     </div>
   </section>
 
-  <section class="blk">
-    <div class="wrap">
-      <p class="kicker">O que você vai ver na aula</p>
-      <h2 class="sec-title">Os 5 erros, um por um</h2>
-      <ol class="erros longo">
-        <li><div><strong>Comprar o boi no olho.</strong><span>Na feira, a conta das arrobas é feita na estimativa e a diferença sai do seu bolso antes de o animal chegar ao cocho. O Lucas explica por que compra na balança e que animal tem onde colocar carne. <em>Um garrote de 9 arrobas sem raça chega a 12 arrobas, e na região dele ninguém compra boi gordo com esse peso.</em></span></div></li>
-        <li><div><strong>Escolher o núcleo pelo preço do saco.</strong><span>O Lucas trocou um núcleo de R$ 170 por um de R$ 105 achando que era tudo igual. O GMD do lote caiu de 1,7 kg para 700 gramas por dia. Ele conta o que aprendeu com esse prejuízo.</span></div></li>
-        <li><div><strong>Esquecer a água.</strong><span>Todo mundo olha o cocho e pouca gente olha o bebedouro. Água suja segura o consumo e o ganho de peso. Na aula ele mostra o que confere todo dia.</span></div></li>
-        <li><div><strong>Errar na leitura e no espaço de cocho.</strong><span>Lote apertado vira briga por comida e animal que fica para trás. Você vai ver o espaço que cada animal precisa e como ler o cocho para acertar o trato.</span></div></li>
-        <li><div><strong>Não acompanhar o lote.</strong><span>Muita gente confina e não sabe dizer o custo da arroba produzida. Peso de entrada, pesagem aos 30 dias, GMD e custo: sem esses números o confinamento vira tiro no escuro.</span></div></li>
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <div class="section-tag">01 / O que você vai ver na aula</div>
+        <h2>Os 5 erros, <em>um por um</em></h2>
+      </div>
+      <ol class="decision-timeline">
+        <li class="decision-row">
+          <span class="row-num">01</span>
+          <div class="row-title"><h3>Comprar o boi no olho.</h3><p>Na feira, a conta das arrobas é feita na estimativa e a diferença sai do seu bolso antes de o animal chegar ao cocho. O Lucas explica por que compra na balança e que animal tem onde colocar carne. <em>Um garrote de 9 arrobas sem raça chega a 12 arrobas, e na região dele ninguém compra boi gordo com esse peso.</em></p></div>
+          <span class="row-badge">ERRO 01</span>
+        </li>
+        <li class="decision-row">
+          <span class="row-num">02</span>
+          <div class="row-title"><h3>Escolher o núcleo pelo preço do saco.</h3><p>O Lucas trocou um núcleo de R$ 170 por um de R$ 105 achando que era tudo igual. O GMD do lote caiu de 1,7 kg para 700 gramas por dia. Ele conta o que aprendeu com esse prejuízo.</p></div>
+          <span class="row-badge">ERRO 02</span>
+        </li>
+        <li class="decision-row">
+          <span class="row-num">03</span>
+          <div class="row-title"><h3>Esquecer a água.</h3><p>Todo mundo olha o cocho e pouca gente olha o bebedouro. Água suja segura o consumo e o ganho de peso. Na aula ele mostra o que confere todo dia.</p></div>
+          <span class="row-badge">ERRO 03</span>
+        </li>
+        <li class="decision-row">
+          <span class="row-num">04</span>
+          <div class="row-title"><h3>Errar na leitura e no espaço de cocho.</h3><p>Lote apertado vira briga por comida e animal que fica para trás. Você vai ver o espaço que cada animal precisa e como ler o cocho para acertar o trato.</p></div>
+          <span class="row-badge">ERRO 04</span>
+        </li>
+        <li class="decision-row">
+          <span class="row-num">05</span>
+          <div class="row-title"><h3>Não acompanhar o lote.</h3><p>Muita gente confina e não sabe dizer o custo da arroba produzida. Peso de entrada, pesagem aos 30 dias, GMD e custo: sem esses números o confinamento vira tiro no escuro.</p></div>
+          <span class="row-badge">ERRO 05</span>
+        </li>
       </ol>
     </div>
   </section>
 
-  <section class="blk alt">
-    <div class="wrap who">
-      <img src="/assets/lucas.webp" alt="Lucas Borba, da Agropecuária LB" width="300" height="300" loading="lazy" decoding="async">
-      <div>
-        <p class="kicker">Quem dá a aula</p>
+  <section class="sec mentor">
+    <div class="container mentor-grid">
+      <div class="mentor-photo-wrap"><img class="mentor-photo" src="/assets/lucas.webp" alt="Lucas Borba, da Agropecuária LB" width="1080" height="1080" loading="lazy" decoding="async"></div>
+      <div class="mentor-bio">
+        <div class="section-tag">02 / Quem dá a aula</div>
         <p><strong>Lucas Borba</strong> cria boi há mais de 15 anos e há 2 anos toca a Agropecuária LB em confinamento 100% fechado. Os erros da aula são os que ele cometeu e corrigiu na própria fazenda. Na aula ele abre os números dele, os bons e os ruins.</p>
         <div class="visor" role="group" aria-label="Números de um lote da Agropecuária LB">
           <div class="row">
@@ -92,7 +118,7 @@
 
   <section class="depo" aria-labelledby="depo-titulo">
     <div class="depo-head">
-      <p class="depo-kicker">Quem já aplica</p>
+      <p class="depo-kicker">03 / Quem já aplica</p>
       <h2 class="depo-title" id="depo-titulo">O que os alunos <em>estão dizendo</em></h2>
       <p class="depo-sub">Prints reais das conversas com os alunos da Mentoria Agro LB. Nomes e telefones ficam de fora.</p>
     </div>
@@ -100,60 +126,72 @@
     <p class="depo-note">Resultados são dos lotes de cada aluno e variam conforme compra, dieta, estrutura, sanidade e manejo.</p>
   </section>
 
-  <section class="blk">
-    <div class="wrap">
-      <p class="kicker">Para quem é</p>
-      <h2 class="sec-title">Essa aula é para você se</h2>
-      <ul class="para">
-        <li>Você <strong>já confina</strong> e o lote ganha menos do que deveria.</li>
-        <li>Você <strong>quer começar</strong> com poucos animais sem pagar para aprender sozinho.</li>
-        <li>Você compra boi e quer <strong>fechar a conta antes</strong> de entrar no curral.</li>
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <div class="section-tag">04 / Para quem é</div>
+        <h2>Essa aula é <em>para você se</em></h2>
+      </div>
+      <ul class="para-grid">
+        <li><span class="check-icon" aria-hidden="true">✓</span><p>Você <strong>já confina</strong> e o lote ganha menos do que deveria.</p></li>
+        <li><span class="check-icon" aria-hidden="true">✓</span><p>Você <strong>quer começar</strong> com poucos animais sem pagar para aprender sozinho.</p></li>
+        <li><span class="check-icon" aria-hidden="true">✓</span><p>Você compra boi e quer <strong>fechar a conta antes</strong> de entrar no curral.</p></li>
       </ul>
     </div>
   </section>
 
-  <section class="blk alt">
-    <div class="wrap">
-      <p class="kicker">Como funciona</p>
-      <h2 class="sec-title">Três passos</h2>
-      <ol class="passos">
-        <li><span><strong>Garanta o ingresso de R$ 7</strong> na Hotmart.</span></li>
-        <li><span><strong>Entre no grupo da turma</strong> no WhatsApp. O botão aparece logo depois da compra.</span></li>
-        <li><span><strong>Assista ao vivo.</strong> Dia, horário e link da aula saem no grupo.</span></li>
+  <section class="sec alt">
+    <div class="container">
+      <div class="sec-head">
+        <div class="section-tag">05 / Como funciona</div>
+        <h2>Três <em>passos</em></h2>
+      </div>
+      <ol class="passos-grid">
+        <li><span class="row-num">01</span><p><strong>Garanta o ingresso de R$ 7</strong> na Hotmart.</p></li>
+        <li><span class="row-num">02</span><p><strong>Entre no grupo da turma</strong> no WhatsApp. O botão aparece logo depois da compra.</p></li>
+        <li><span class="row-num">03</span><p><strong>Assista ao vivo.</strong> Dia, horário e link da aula saem no grupo.</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="blk">
-    <div class="wrap">
-      <p class="kicker">Perguntas rápidas</p>
-      <h2 class="sec-title">Antes de comprar</h2>
-      <details class="faq"><summary>Como eu recebo o link da aula?</summary><p>Depois do pagamento você entra no grupo da turma da semana no WhatsApp. O link sai lá.</p></details>
-      <details class="faq"><summary>Paguei no Pix. E agora?</summary><p>Assim que a Hotmart confirmar o pagamento, você vai para a página com o botão do grupo da turma.</p></details>
-      <details class="faq"><summary>Vão vender alguma coisa na aula?</summary><p>No final o Lucas apresenta a Mentoria Agro LB para quem quiser conhecer. A aula vale por si só.</p></details>
-      <details class="faq"><summary>O resultado do Lucas vai ser o meu?</summary><p>Não. Os números são dos lotes dele. O seu depende de compra, dieta, estrutura, sanidade, mercado e acompanhamento.</p></details>
+  <section class="sec faq-sec">
+    <div class="container faq-grid">
+      <div class="faq-header">
+        <div class="section-tag">06 / Perguntas rápidas</div>
+        <h2>Antes de <em>comprar</em></h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Como eu recebo o link da aula?<span class="toggle" aria-hidden="true">+</span></summary><p class="faq-answer">Depois do pagamento você entra no grupo da turma da semana no WhatsApp. O link sai lá.</p></details>
+        <details class="faq-item"><summary>Paguei no Pix. E agora?<span class="toggle" aria-hidden="true">+</span></summary><p class="faq-answer">Assim que a Hotmart confirmar o pagamento, você vai para a página com o botão do grupo da turma.</p></details>
+        <details class="faq-item"><summary>Vão vender alguma coisa na aula?<span class="toggle" aria-hidden="true">+</span></summary><p class="faq-answer">No final o Lucas apresenta a Mentoria Agro LB para quem quiser conhecer. A aula vale por si só.</p></details>
+        <details class="faq-item"><summary>O resultado do Lucas vai ser o meu?<span class="toggle" aria-hidden="true">+</span></summary><p class="faq-answer">Não. Os números são dos lotes dele. O seu depende de compra, dieta, estrutura, sanidade, mercado e acompanhamento.</p></details>
+      </div>
     </div>
   </section>
 
-  <section class="blk" id="oferta-final">
-    <div class="wrap wide">
-      <div class="close-card">
-        <span class="badge">Aula ao vivo · toda semana</span>
-        <h2>Entre na turma desta semana</h2>
-        <p class="valor-final">R$ 7</p>
-        <a class="btn js-checkout" href="#oferta" data-pos="final">Quero entrar na turma</a>
+  <section class="sec offer" id="oferta-final">
+    <div class="container">
+      <div class="offer-header">
+        <span class="kicker-pill">Aula ao vivo · toda semana</span>
+        <h2>Entre na turma <em>desta semana</em></h2>
+      </div>
+      <div class="checkout-card final">
+        <div class="pricing-spotlight"><p class="preco"><span class="currency">R$</span><span class="number">7</span></p></div>
+        <a class="btn-checkout js-checkout" href="#oferta" data-pos="final">Quero entrar na turma</a>
         <p class="checkout-aviso" role="status">O pagamento ainda está sendo configurado. Volte em alguns minutos.</p>
       </div>
     </div>
   </section>
 
-  <footer class="foot"><div class="wrap">
-    <p><a href="/politica-de-privacidade">Política de Privacidade</a></p>
-    <p>Este site não é afiliado ao Facebook nem à Meta. Resultados citados são de lotes da Agropecuária LB e não garantem o mesmo desempenho.</p>
-    <p>AGROPECUÁRIA LB · Estudo e manejo que geram resultados.</p>
+  <footer class="site-footer"><div class="container footer-content">
+    <div class="footer-brand"><span class="brand-badge">AGRO LB</span><p>AGROPECUÁRIA LB · Estudo e manejo que geram resultados.</p></div>
+    <div class="footer-meta">
+      <p><a href="/politica-de-privacidade">Política de Privacidade</a></p>
+      <p>Este site não é afiliado ao Facebook nem à Meta. Resultados citados são de lotes da Agropecuária LB e não garantem o mesmo desempenho.</p>
+    </div>
   </div></footer>
 
-  <div class="sticky" id="sticky"><a class="btn js-checkout" href="#oferta" data-pos="sticky">Entrar na turma por R$ 7</a></div>
+  <div class="sticky" id="sticky"><a class="sticky-cta js-checkout" href="#oferta" data-pos="sticky">Entrar na turma por R$ 7</a></div>
 
   <script>
   (function(){
