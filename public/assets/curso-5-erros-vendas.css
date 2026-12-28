@@ -2,6 +2,10 @@
    Segue o design system da home (public/style.css): mesmos tokens, fontes e componentes.
    A página /os-5-erros-do-confinamento/grupo continua com aula-5-erros.css + curso-5-erros.css. */
 
+/* Fontes de reserva com as medidas de Manrope e DM Sans: evitam o salto do layout (CLS) quando a fonte do Google chega. */
+@font-face{font-family:'Manrope Fallback';src:local('Arial');ascent-override:102.66%;descent-override:28.89%;line-gap-override:0%;size-adjust:103.9%}
+@font-face{font-family:'DM Sans Fallback';src:local('Arial');ascent-override:94.9%;descent-override:29.66%;line-gap-override:0%;size-adjust:104.53%}
+
 :root{
   color-scheme:dark;
   --ink:#000;--bg-deep:#09090b;--bg-card:#141417;--bg-raised:#1c1c22;
@@ -9,8 +13,8 @@
   --gold:#f59e0b;--gold-light:#fbbf24;--gold-dark:#d97706;
   --white:#fafafa;--text-silver:#d4d4d8;--text-muted:#a1a1aa;
   --green-profit:#22c55e;--red-alert:#ef4444;
-  --font-display:'Manrope',-apple-system,BlinkMacSystemFont,sans-serif;
-  --font-body:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-display:'Manrope','Manrope Fallback',-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-body:'DM Sans','DM Sans Fallback',-apple-system,BlinkMacSystemFont,sans-serif;
   --font-mono:'Chakra Petch',monospace;
   --ease:cubic-bezier(.16,1,.3,1);
 }
